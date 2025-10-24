@@ -1,0 +1,32 @@
+{
+  "schema_num": [
+    "lot_size",
+    "age",
+    "living_area",
+    "bedrooms",
+    "bathrooms",
+    "rooms",
+    "land_value",
+    "median_income",
+    "total_rooms",
+    "total_bedrooms",
+    "households",
+    "population",
+    "longitude",
+    "latitude",
+    "rooms_per_household",
+    "bedrooms_per_room"
+  ],
+  "schema_cat": [
+    "heating",
+    "fuel",
+    "sewer",
+    "ocean_proximity",
+    "central_air",
+    "street",
+    "waterfront",
+    "new_construction",
+    "zoning"
+  ],
+  "log_target": true
+}
